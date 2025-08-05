@@ -1,0 +1,113 @@
+body{
+    margin: 0;
+    background-color: rgb(224, 224, 224);
+    font-family: sans-serif;
+    /* background-image: url(background.webp); */
+}
+header{
+    background-color: #1f1f2e;
+    position:fixed;
+    top: 0px;
+    width: 100%;
+    font-size: 28px;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    letter-spacing: 2px;
+    font-family: sans-serif;
+    z-index: 100;
+}
+.content{
+    margin: 50px;
+    margin-top: 150px;
+}
+.istay{
+    position: sticky;
+    top: 100px;
+    padding: 20px;
+    background-color: rgb(121, 220, 192);
+    border-left: 8px solid #00b894;
+    font-weight: bold;
+    font-size: 15px;
+    z-index: 10;
+}
+.fancy{
+    position: relative;
+    padding: 50px;
+    background-color: white;
+    font-size: 25px;
+    margin-top: 30px;
+    border-radius: 20px;
+    line-height: 30px;
+    font-size: 20px;
+    z-index: 20;
+}
+.overlay{
+    position: relative;
+    padding: 30px;
+    border-radius: 20px;
+    background-color: #ffeaa7;
+    margin-top: 50px;
+    z-index: 9;
+}
+.imp{
+    position: absolute;
+    background-color: rgb(201, 13, 13);
+    color: white;
+    font-size:20px;
+    right: 20px;
+    top: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: auto;
+}
+.box{
+    background-color: #ffeaa7;
+    padding: 10px;
+    font-weight: bold;
+}
+.sits{
+  padding: 10px;
+  background-color: #ffeaa7;
+}
+.bright{
+    position: relative;
+    padding: 30px;
+    margin-top: 50px;
+    background: radial-gradient(circle,#74b9ff,#0984e3);
+    border-radius: 15px;
+    z-index: 15;
+}
+.creative{
+    background-color: white;
+    padding: 20px;
+    margin-top: 50px;
+    border-radius: 20px;
+    border-left:10px solid rgb(78, 78, 78);
+    line-height: 50px;
+    font-size: 15px;
+}
+.framed{
+    margin-top: 50px;
+    padding: 40px;
+    background-color: #f3f0ff;
+    border:5px double #6c5ce7;
+    border-radius: 20px;
+    font-weight: bold;
+    z-index: 20;
+}
+.more{
+    margin-top: 80px;
+    background-color: white;
+    padding: 50px;
+    line-height: 30px;
+    border-radius: 10px;
+}
+footer{
+    background-color: #2d3436;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    font-size: 18px;
+    margin-top: 100px;
+}
